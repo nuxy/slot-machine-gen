@@ -57,3 +57,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 ## 1.3.10 - 2026-10-09
 
 - Documentation and publishing changes
+
+## 1.3.11 - 2026-12-19
+
+- Upgraded outdated NPM packages / NPM security updates

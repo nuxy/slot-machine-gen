@@ -33,18 +33,14 @@
   "author": "Marc S. Brooks <devel@mbrooks.info> (https://mbrooks.info)",
   "license": "MIT",
   "devDependencies": {
-    "@babel/cli": "^7.29.20",
-    "@babel/core": "^7.29.21",
-    "@babel/eslint-parser": "^7.29.20",
-    "@babel/preset-env": "^7.29.20",
-    "@babel/register": "^7.29.17",
+    "@babel/cli": "^8.1.8",
+    "@babel/core": "^8.1.9",
+    "@babel/eslint-parser": "^8.1.8",
+    "@babel/preset-env": "^8.1.5",
     "@node-minify/clean-css": "^11.1.0",
     "@node-minify/cli": "^11.1.0",
     "@node-minify/uglify-js": "^11.1.0",
     "eslint": "^9.39.5",
     "sass": "^1.109.0"
-  },
-  "overrides": {
-    "got": "^12.0.0"
   }
 }

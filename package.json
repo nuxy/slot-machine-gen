@@ -40,7 +40,7 @@
     "@node-minify/clean-css": "^11.1.0",
     "@node-minify/cli": "^11.1.0",
     "@node-minify/uglify-js": "^11.1.0",
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "sass": "^2.2.0"
   }
 }

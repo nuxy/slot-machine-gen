@@ -61,3 +61,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 ## 1.3.11 - 2026-12-19
 
 - Upgraded outdated NPM packages / NPM security updates
+
+## 1.4.0 - 2026-12-19
+
+- Upgraded ESLint to v10 major release
+- Upgraded SASS to v2 major release
+- Upgraded Babel to v8 major release

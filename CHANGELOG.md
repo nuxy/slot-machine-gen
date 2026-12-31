@@ -67,3 +67,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Upgraded ESLint to v10 major release
 - Upgraded SASS to v2 major release
 - Upgraded Babel to v8 major release
+
+## 1.4.1 - 2027-01-01
+
+- Updated copyright year / license URL
+- NPM security updates
